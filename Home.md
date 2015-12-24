@@ -1,5 +1,3 @@
-Welcome to the zidade-web wiki!
-
 Git Branching model:
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 

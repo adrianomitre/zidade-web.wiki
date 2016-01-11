@@ -37,7 +37,8 @@ malfeitos de obras públicas (danificar outras coisas/vias) ou privadas (em desa
 * infrações diversas (ex: colar cartazes em postes ou outras formas de publicidade proibida, estacionamento em local proibido, carro abandonado, atentado ao pudor, ruído excessivo e/ou em local/horário impróprio, etc);
 * vazamentos de agua (agua/esgoto) tanto em vias públicas como ruas e calçadas quanto em propriedades como casas e estabelecimentos;
 * locais que possuem chance de alagamento devido a rios ou esgoto ‘mal feito’;
-* ruas que não possuem asfalto ou o mesmo está em péssimo estado.
+* ruas que não possuem asfalto ou o mesmo está em péssimo estado;
+* motorista de ônibus, viatura policial, ambulância ou outro veículo público dirigindo mal (i.e., em desacordo com a legislação de trânsito e/ou de maneira perigosa ou prejudicial aos demais).
 
 ### O relato
 Cada relato será constituído de uma descrição textual e um ou mais arquivos multimídia associados (tipicamente fotos), além de coordenadas de latitude e de longitude (preenchimento automático com chance de correção, como do 99Taxis), data, hora e usuário (automáticos, i.e., o usuário não irá preencher).

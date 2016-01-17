@@ -9,6 +9,13 @@ Shared knowledge among web and mobile app must be kept here in the zidade-web re
 
 ## Zidade-web specific guidelines
 
-### Style guides:
+### Actual
+
+#### Style guides:
 * [Ruby Style Guide - A community-driven Ruby coding style guide](https://github.com/bbatsov/ruby-style-guide)
 * [Rails Style Guide - A community-driven Ruby on Rails 4 style guide](https://github.com/bbatsov/rails-style-guide)
+
+### Under consideration
+
+#### Continuous Integration
+* [Travis CI - Test and Deploy Your Code with Confidence](https://travis-ci.org/)

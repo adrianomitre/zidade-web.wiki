@@ -1,7 +1,7 @@
 # Proposta aplicativo INOVApps
 
 ## Resumo
-Um aplicativo para facilitar o relato de problemas com a cidade. Haverá mecanismos de colaboração social para filtrar relatos incorretos ou imprecisos e para marcar problemas como já resolvidos. O propósito é duplo: (i) tanto fornecer informações às autoridades para que os problemas sejam resolvidos (ii) quanto permitir uma avaliação da eficiência das autoridades em fazê-lo de maneira transparente com consultas como "quanto tempo em média leva para tapar um buraco em tal cidade ou bairro?" ou "Quantos relatos de buracos existem em tal cidade ou bairro?" etc.
+Um aplicativo para facilitar o relato de problemas com a cidade. Haverá mecanismos de colaboração social para filtrar relatos incorretos ou imprecisos e para marcar problemas como já resolvidos. O propósito é duplo: (i) tanto fornecer informações às autoridades para que os problemas sejam resolvidos (ii) quanto permitir uma avaliação da eficiência das autoridades em fazê-lo de maneira transparente com consultas como "quanto tempo em média leva para tapar um buraco em tal cidade ou bairro?" ou "Quantos relatos de buracos pendentes existem em tal cidade ou bairro?" etc.
 
 ## Proposta Detalhada
 

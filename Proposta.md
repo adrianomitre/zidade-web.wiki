@@ -13,7 +13,7 @@ Qual bairro de Belo Horizonte possui as calçadas mais "caminháveis"?
 Quais as ruas mais bem iluminadas de São Paulo?
 
 ### Meios
-Oferecer, por meio de aplicativos web (site) e de smartphone (app), uma forma para os cidadãos fazer, acompanhar e consultar relatos, formando uma base de dados dinâmica e atualizada via crowdsourcing. Estimular o engajamento da população, lançando mão de ludificacação, em não apenas fazer relatos, mas também revisar, atualizar, corrigir, filtrar e priorizar relatos feitos por outras pessoas.
+Oferecer, por meio de aplicativos web (site) e de smartphone (app), uma forma para os cidadãos fazerem, acompanharem e consultarem relatos, formando uma base de dados dinâmica e atualizada via crowdsourcing. Estimular o engajamento da população, lançando mão de ludificacação, em não apenas fazer relatos, mas também revisar, atualizar, corrigir, filtrar e priorizar relatos feitos por outras pessoas.
 
 ### Problemas a serem relatados
 Problemas bem-definidos, de urgência moderada à baixa (do contrário, deve-se ligar para 190/193/156), associado a uma localidade específica.

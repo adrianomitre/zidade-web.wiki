@@ -41,7 +41,7 @@ malfeitos de obras públicas (danificar outras coisas/vias) ou privadas (em desa
 * motorista de ônibus, viatura policial, ambulância ou outro veículo oficial/público (ex: DETRAN, diplomata) dirigindo em desacordo com a legislação de trânsito e/ou de maneira inadequada ou perigosa.
 
 ### O relato
-Cada relato será constituído de uma descrição textual e um ou mais arquivos multimídia associados (tipicamente fotos), além de coordenadas de latitude e de longitude (preenchimento automático com chance de correção, como do 99Taxis), data, hora e usuário (automáticos, i.e., o usuário não irá preencher).
+Cada relato será constituído de uma descrição textual e/ou um ou mais arquivos multimídia associados (tipicamente fotos, mas ocasionalmente vídeos ou áudios), além de coordenadas de latitude e de longitude (preenchimento automático com possibilidade de correção como de apps de e-hailing), data, hora e usuário (automáticos, i.e., o usuário não irá preencher).
 A descrição textual poderá ser preenchido automaticamente, seja por auto-completamento ou por seleção em um conjunto de categorias/tags pré-determinadas (ex: "buraco no asfalto").
 
 ## Nome do aplicativo
